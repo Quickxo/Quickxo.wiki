@@ -1,0 +1,6 @@
+* [Home](https://github.com/Quickxo/Quickxo/wiki)
+* [Introduction](https://github.com/Quickxo/Quickxo/wiki/Introduction)
+* [Quickxo folders](https://github.com/Quickxo/Quickxo/wiki/Quickxo-folders)
+* [Getting started](https://github.com/Quickxo/Quickxo/wiki/Getting-started)
+* [Which MVC ?](https://github.com/Quickxo/Quickxo/wiki/Which-MVC)
+* [Conclusion](https://github.com/Quickxo/Quickxo/wiki/Conclusion)
