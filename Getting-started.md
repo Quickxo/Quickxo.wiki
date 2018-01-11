@@ -36,7 +36,7 @@ automatically (the sqlite database) in the **models** folder and a full MVC webs
 be up and running !
 
 To set your own database parameters, open the file **Db.php** in the 
-folder **model**. The **getInstance** function needs to be edited
+in the **models** folder. The **getInstance** function needs to be edited
 according to your database parameters.
 
 ```
