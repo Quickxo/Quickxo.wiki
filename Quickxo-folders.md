@@ -63,3 +63,7 @@ for the design of the views: typically images, CSS and Javascript files and
 any other resources published on the Internet and that can be freely downloaded. The
 .htaccess file can be deleted as no .htaccess file is equivalent to allow access to anybody
 
+Unfolded, Quickxo has the following structure:
+
+![Folders](https://github.com/Quickxo/Quickxo-Demo/blob/master/public/images/folders-unfolded.png)
+
