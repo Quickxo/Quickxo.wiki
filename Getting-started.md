@@ -32,7 +32,7 @@ By default, Quickxo is configured to connect to a Sqlite database named **dbName
 Thus, the minimum configuration action to perform is to activate **php_pdo_sqlite** 
 extension if it has been desactivated and the website will be ready to run. When 
 typing the URL `http://localhost/WebsiteName`, a blank "dbName" file will be created 
-automatically (the sqlite database) at the root folder and a full MVC website will 
+automatically (the sqlite database) in the **models** folder and a full MVC website will 
 be up and running !
 
 To set your own database parameters, open the file **Db.php** in the 
