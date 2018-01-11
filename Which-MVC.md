@@ -27,7 +27,7 @@ The below diagram from “Architecting Applications for the Enterprise”
 by Dino Esposito and Andrea Saltarello’s book depicts the main 
 presentation patterns and their variations 
 
-![Presentation Patterns](https://github.com/Quickxo/Quickxo-Demo/blob/master/public/img/PresentationPatterns.png)
+![Presentation Patterns](https://github.com/Quickxo/Quickxo-Demo/blob/master/public/images/PresentationPatterns.png)
 
 ***
 
@@ -55,7 +55,7 @@ view and model, and is not responsible for updating the view.
 It simply process the user action and updates model. The view has
 to query and get the status of the changed model and render it. The only time Controller takes parts if a new view has to be rendered. 
 
-![MVC base](https://github.com/Quickxo/Quickxo-Demo/blob/master/public/img/mvcbase.png)
+![MVC base](https://github.com/Quickxo/Quickxo-Demo/blob/master/public/images/mvcbase.png)
 
 ***
 
@@ -96,7 +96,7 @@ updates the View using the contract.
 * Passive View: The view is really passive, light weight. View doesn’t 
 know the model
 
-![MVC base](https://github.com/Quickxo/Quickxo-Demo/blob/master/public/img/mvp-passiveview.png)
+![MVC base](https://github.com/Quickxo/Quickxo-Demo/blob/master/public/images/mvp-passiveview.png)
 
 * Supervising Controller: The view is active, binds the model using data binding or 
 simple code in view.
@@ -119,7 +119,7 @@ This particular pattern is well suited for rich UI applications and
 it really suits specific UI technologies like WPF and Silverlight 
 applications. 
 
-![MVC base](https://github.com/Quickxo/Quickxo-Demo/blob/master/public/img/presentationmodel.png)
+![MVC base](https://github.com/Quickxo/Quickxo-Demo/blob/master/public/images/presentationmodel.png)
 
 ***
 
