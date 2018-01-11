@@ -23,6 +23,9 @@ Using HTTP GET request method, every URL for a website named for example
 
 That's it !   
 
+Using HTTP POST request method, it works as for HTTP GET but the user
+will not bookmark the considered page.
+
 ***
 
 ## Dispatcher ##
