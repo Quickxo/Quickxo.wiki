@@ -1,10 +1,16 @@
 ## Quickxo folder structure ##
 
-Quickxo contains 6 folders: 
+Quickxo contains 5 folders: 
 
 ![Folders](https://github.com/Quickxo/Quickxo-Demo/blob/master/public/images/folders.png)
 
-- **commands**: This folder contains all the action classes which
+- **config**: This folder contains the configuration file **Config.php**.
+There is no need to modify this file except if the structure of Quickxo 
+has to be modified for local constraints. 
+
+- **controllers**: This folder contains the front controller: **Controller.php**
+There is no need to modify this file except to add a dispatcher as explained earlier. It
+also contains the sub-folder **commands**: This sub-folder contains all the action classes which
 are instantiated by the front controller. Each action class
 is related to a Web page and contains its logic, separated from its design.
 This is one criteria of the MVC design pattern. Above all, this folder contains
@@ -27,13 +33,6 @@ abstract class Command {
 All action classes are inheriting from this class, hence they 
 all override the **doExecute** method which contains the logic of the
 related Web page. 
-
-- **config**: This folder contains the configuration file **Config.php**.
-There is no need to modify this file except if the structure of Quickxo 
-has to be modified for local constraints. 
-
-- **controllers**: This folder contains the front controller: **Controller.php**
-There is no need to modify this file except to add a dispatcher as explained earlier.
 
 - **models**: Contains another criteria of the MVC design pattern: 
 separation of the database logic. Quickxo rely on PDO 
