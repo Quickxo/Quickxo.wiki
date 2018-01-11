@@ -101,7 +101,7 @@ know the model
 * Supervising Controller: The view is active, binds the model using data binding or 
 simple code in view.
 
-![MVC base](https://github.com/Quickxo/Quickxo-Demo/blob/master/public/img/mvp-supervisingcontroller.png)
+![MVC base](https://github.com/Quickxo/Quickxo-Demo/blob/master/public/images/mvp-supervisingcontroller.png)
 
 With MVP, the controller is replaced by a presenter which presents user actions to the backend system; after 
 getting the response it presents the response to the users, whereas the Controller in the MVC pattern doesn’t 
