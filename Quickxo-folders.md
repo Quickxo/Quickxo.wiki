@@ -32,7 +32,9 @@ abstract class Command {
 
 All action classes are inheriting from this class, hence they 
 all override the **doExecute** method which contains the logic of the
-related Web page. 
+related Web page. Commands also contains a sub-folder: **classes**: This
+sub-folder is supposed to contain helper classes that could be used by
+more than one controller, allowing code reuse.
 
 - **models**: Contains another criteria of the MVC design pattern: 
 separation of the database logic. Quickxo rely on PDO 
