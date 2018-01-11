@@ -67,7 +67,7 @@ whatsoever.
 ## Quickxo-Demo  ##
 
 A small website is available to get a working example of Quickxo
-on Github, it uses a working Sqlite database and just needs the 
+on Github, it uses a fully operational Sqlite database and just needs the 
 **pdo_sqlite** PHP extension to be activated to run right after download.
 Some parts of this demo website also use **curl** and **soap** PHP extensions
 which are loaded by default on almost all standard installations.
