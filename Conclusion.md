@@ -50,18 +50,17 @@ is there any difficulty to use an ORM like Doctrine or Propel, you
 
 ## Ajax ##
 
-JQuery or any Ajax framework will run correctly, their calls should not 
-be processed by the controller until a dispatcher is added especially to handle
- Ajax calls. Without dispatcher, Ajax calls should be adressed like 
- web services: The PHP code must be placed in one or multiple special folders
- without htaccess file restricting external access.
+JQuery or any Ajax framework will run correctly, their calls are processed by the controller 
+with or without a dispatcher added especially to handle
+ Ajax calls. Without dispatcher, Ajax calls are adressed like 
+ standard pages.
 
 ***
 
 ## License ##
   
-Quickxo is licensed under the [**Unlicense**](http://unlicense.org) with no conditions 
-whatsoever. Therefore, this dedicates Quickxo to the **public domain**.   
+Quickxo is licensed under [**The MIT License**](https://opensource.org/licenses/MIT) with no conditions 
+whatsoever.    
   
 *** 
 
@@ -69,6 +68,8 @@ whatsoever. Therefore, this dedicates Quickxo to the **public domain**.
 
 A small website is available to get a working example of Quickxo
 on Github, it uses a working Sqlite database and just needs the 
-**php_pdo_sqlite** extension to be activated to run right after download.
+**pdo_sqlite** PHP extension to be activated to run right after download.
+Some parts of this demo website also use **curl** and **soap** PHP extensions
+which are loaded by default on almost all standard installations.
 
 [Test the demo !](https://github.com/Quickxo/Quickxo-Demo)
