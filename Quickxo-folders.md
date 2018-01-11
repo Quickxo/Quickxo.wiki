@@ -2,7 +2,7 @@
 
 Quickxo contains 6 folders: 
 
-![Folders](https://github.com/Quickxo/Quickxo-Demo/blob/master/public/img/folders.png)
+![Folders](https://github.com/Quickxo/Quickxo-Demo/blob/master/public/images/folders.png)
 
 - **commands**: This folder contains all the action classes which
 are instantiated by the front controller. Each action class
