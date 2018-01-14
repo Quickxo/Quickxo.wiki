@@ -76,7 +76,7 @@ which are loaded by default on almost all standard installations.
 [Test the demo !](https://github.com/Quickxo/Quickxo-Demo)
 
 A live version of the demo website is also available but without Webservices 
-because of web hosting service limitations not allowing cURL and SOAP PHP extensions
+because of Web hosting service limitations not allowing cURL and SOAP PHP extensions
 to be loaded. 
 
 [Check the demo !](http://quickxo.free.fr/)
