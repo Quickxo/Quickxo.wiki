@@ -1,6 +1,6 @@
 ## Quickxo folder structure ##
 
-Quickxo contains 5 folders: 
+Quickxo contains 6 folders: 
 
 ![Folders](https://github.com/Quickxo/Quickxo-Demo/blob/master/public/images/folders.png)
 
