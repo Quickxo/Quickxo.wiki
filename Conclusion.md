@@ -74,3 +74,11 @@ Some parts of this demo website also use **curl** and **soap** PHP extensions
 which are loaded by default on almost all standard installations.
 
 [Test the demo !](https://github.com/Quickxo/Quickxo-Demo)
+
+A live version of the demo website is also available but without Webservices 
+because of web hosting service limitations not allowing cURL and SOAP PHP extensions
+to be loaded. 
+
+[Check the demo !](http://quickxo.free.fr/)
+
+This light version is also powered by MySQL (SQLite not allowed).
