@@ -10,7 +10,8 @@ lines of code.
 
 Quickxo is Object Oriented and uses PHP Data Objects (PDO) extension 
 by default. It also uses spl_autoload_register and therefore needs at 
-least **PHP version 5.1.2** to run.
+least **PHP version 5.1.2** to run. Its minimum PHP version check has been 
+elevated to **PHP version 5.2.0** in index.php for JSON support (Ajax).
 
 ***
 
