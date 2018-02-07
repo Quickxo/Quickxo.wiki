@@ -28,7 +28,7 @@ will not bookmark the considered page.
 
 ***
 
-## Dispatcher ##
+## Dispatcher and Action Factory ##
 
 Of course, it remains possible to request specific Web pages 
 outside of this general pattern (for Ajax calls for example). 
@@ -39,8 +39,13 @@ multiple controllers, each mapping to a set of distinct services.
 A simple dispatcher can be encapsulated within the main controller 
 to provide either a static dispatching to the views or a more 
 sophisticated dynamic dispatching mechanism (for Ajax calls or whatsoever).
-This dispatcher should then be implemented in the static method
-**getCommand** of the class **Controller**.
+This dispatcher should then be implemented in the servlet **Controller**.
+
+At the same time, it could be an opportunity to implement an action factory. This  
+"Factory Method" design pattern could replace most of the code of the **run** method in 
+the Controller class used to instanciate the action class. It could be an abstract class
+with a single static method "createAction" returning the instanciated action class related to 
+the "command" parameter. 
 
 ***
 
